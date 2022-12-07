@@ -15,18 +15,15 @@ How to run object_tracking.py
 
 `
 
-'<pre>usage: object_tracking.py [-h] --video VIDEO [--yolo YOLO] --weights WEIGHTS
+'<pre>usage:  python3 object_tracking.py [-h] --video VIDEO [--yolo YOLO] --weights WEIGHTS
                           [--frame FRAME] [--verbose VERBOSE] [--line LINE]
 
 options:
-  -h, --help            show this help message and exit
-  --video VIDEO, -v VIDEO
-                        path to video with &apos;/&apos;
-  --yolo YOLO, -y YOLO  path to yolo
-  --weights WEIGHTS, -w WEIGHTS
-                        path to pt file
-  --frame FRAME, -f FRAME
-  --verbose VERBOSE, -ve VERBOSE
-                        Show debug messages and detections in real time
-  --line LINE, -l LINE  Place of the yellow line on screen
+  -h, --help  :  show help message and exit
+  --video VIDEO, -v VIDEO   :  path to video with &apos;/&apos;
+  --yolo YOLO, -y YOLO   :  path to local yolov5 repository
+  --weights WEIGHTS, -w WEIGHTS   :  path to pt file
+  --frame FRAME, -f FRAME  :  number of frames to jump while detecting, int, default 20
+  --verbose VERBOSE, -ve VERBOSE  : whether to show debug messages and detections in real time or not, bool, default false
+  --line LINE, -l LINE :  Place of the yellow line on screen, float between 0.0 and 1.0, default 0.75
 </pre>'
