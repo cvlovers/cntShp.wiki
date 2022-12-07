@@ -4,7 +4,7 @@ The flowchart above shows the algorithm of object_tracking.py. For efficiency in
 
 How to run object_tracking.py
 
-'<pre> python3 object_tracking.py [-h] --video VIDEO [--yolo YOLO] --weights WEIGHTS [--frame FRAME] [--verbose VERBOSE] [--line LINE]
+<pre> python3 object_tracking.py [-h] --video VIDEO [--yolo YOLO] --weights WEIGHTS [--frame FRAME] [--verbose VERBOSE] [--line LINE]
 
 options:
   -h, --help  :  show help message and exit
@@ -14,4 +14,4 @@ options:
   --frame FRAME, -f FRAME  :  number of frames to jump while detecting, int, default 20
   --verbose VERBOSE, -ve VERBOSE  : whether to show debug messages and detections in real time or not, bool, default false
   --line LINE, -l LINE :  Place of the yellow line on screen, float between 0.0 and 1.0, default 0.75
-</pre>'
+</pre>
